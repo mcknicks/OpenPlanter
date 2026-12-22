@@ -69,7 +69,7 @@ Documentation and tests added in the fork: `docs/architecture/case-bundles.md`, 
 
 ## Validation notes
 
-- Targeted suite: 106 passed across agent engine/tools, trust anchors, privacy controls, evidence ledger, and case bundle tests.
+- Targeted suite: 109 passed across agent engine/tools, trust anchors, privacy controls, evidence ledger, and case bundle tests.
 - Broader suite excluding environment-dependent tests: 634 passed, 1 failed (pre-existing Reddit OAuth test expecting a specific user-agent string; host environment supplies a Chrome UA), 1 deselected (`TestArtifactEvents` hangs in `chromium_installed()` under the system Playwright install).
 - Runtime smoke test through the actual CLI: `scan osintd2-smoke-9f3a7c --export-bundle` produced report JSON, evidence ledger, empty trace (direct scan), and manifest; `verify-bundle` reported all 3 files matching. Two candidate profiles were queued for attribution review, demonstrating the review queue on real scanner output.
 
